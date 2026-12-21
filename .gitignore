@@ -1,0 +1,45 @@
+# Credenciais
+**/secrets.h
+**/secrets.json
+**/.env
+**/*.key
+**/*.pem
+
+# Build output
+build/
+*.bin
+*.elf
+*.map
+*.hex
+.pio/
+.vscode/
+
+# Python venv
+venv/
+__pycache__/
+*.pyc
+
+# Editor
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# 3D slicer output (manter STL, ignorar gcode gerado)
+*.gcode
+*.bgcode
+
+# Capturas grandes
+*.pcapng
+*.pcap
+
+# Arquivos temporários de docs
+~$*
+.~lock.*
+
+# Backups locais
+backups/
